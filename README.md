@@ -84,7 +84,6 @@ The **Pizza Sales Dashboard** provides a comprehensive analysis of pizza sales d
 
 ---
 
-gshwitha2000-wq/Pizza-Sales-Dashboard-using-PowerBI
 ## 🔮 Future Improvements
 
 * Add customer segmentation
@@ -93,3 +92,11 @@ gshwitha2000-wq/Pizza-Sales-Dashboard-using-PowerBI
 * Add forecasting models
 
 ---
+
+🙏 Acknowledgement
+This has been inspired from @virajbhutada https://github.com/virajbhutada/bi-projects-collection/tree/main
+
+---
+
+📬 Contact
+For feedback or collaboration, feel free to reach out at https://www.linkedin.com/in/ashwitha-gogikar-35839a1b5/
